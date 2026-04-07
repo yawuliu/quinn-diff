@@ -1,0 +1,28 @@
+# Packages-arch-specific-version: 3
+# Quinn Diff packages-arch-specific file
+#
+# Current Quinn Diff input files for Debian can be downloaded from
+# `https://buildd.debian.org/quinn-diff/'.
+#
+# The architecture fields are like build-depends architecture
+# specifiers (see policy manual).
+#
+# Packages prefixed with '%' are source packages; for multi-binary
+# source packages this means _all_ binaries from the package are
+# considered architecture specific.
+#
+# Packages marked "[?]" or ANAIS (Architecture Not Allowed In Source)
+# reflect the restrictions of the source package but are questionable
+# and should be revisited by someone with more time.
+#
+#######################################################
+
+# PACKAGE: <architecture(s)>                         [SOURCE PACKAGE]  [REASON]
+
+# Examples:
+# 3c5x9utils: i386						      # PC hardware specific
+# aboot: alpha							      # alpha boot loader
+# acpi: i386 ia64						      # acpi is i386/ia64 specific
+# acpid: i386 ia64						      # acpi is i386/ia64 specific
+# %afbinit: sparc						      # Sparc gfx card firmware loader
+# [...]
