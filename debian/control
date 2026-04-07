@@ -1,0 +1,23 @@
+Source: quinn-diff
+Section: devel
+Priority: extra
+Maintainer: Debian wanna-build maintainers <debian-wb-team@lists.debian.org>
+Uploaders: Philipp Kern <pkern@debian.org>
+Build-Depends: debhelper (>> 7.0.0), libglib2.0-dev, docbook-utils
+Standards-Version: 3.8.4
+Vcs-Browser: http://git.debian.org/?p=buildd-tools/quinn-diff.git;a=summary
+Vcs-Git: git://git.debian.org/buildd-tools/quinn-diff.git
+
+Package: quinn-diff
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Suggests: lftp
+Description: Compares a Packages file and a Sources file
+ This is a program to compare a Packages file and a Sources file
+ to see which programs need (re)compiling for any given architecture.
+ .
+ Quinn diff can be told about architecture specific packages (e.g. lilo) and
+ can easily exclude them via a Packages-arch-specific file.  The
+ output is a list of source packages complete with accurate section
+ and version information, suitable for use in build daemons or just in
+ a script to auto-snarf the necessary source.
